@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "build": "kirie build",
     "dev": "kirie dev",
@@ -13,7 +13,7 @@
     "@gd-kirie/ipc": "0.17.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "kirie": "0.17.0",
     "typescript": "6.0.3",
     "vite": "8.4.2"
